@@ -25,12 +25,84 @@ footer{background:#041329;color:#c1d4e9;border-top:2px solid var(--gold);padding
 @media(max-width:900px){.navlinks{display:none;position:absolute;top:78px;right:0;left:0;background:#061a3a;padding:18px 4%;flex-direction:column;align-items:stretch;border-bottom:1px solid #d8b45f66}.navlinks.open{display:flex}.menu-toggle{display:block}.nav-actions .btn{display:none}.hero-grid,.intro-grid,.feature-layout,.request-grid{grid-template-columns:1fr}.hero-stage{min-height:300px}.request-aside{position:static}.category-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.nav{height:68px}.brand{font-size:19px}.navlinks{top:68px}.hero{padding:58px 0 42px;min-height:0}.hero h1{font-size:38px}.hero-stage{min-height:245px}.stage-orbit{width:230px}.stage-ribbon{bottom:0}.trustgrid{grid-template-columns:1fr 1fr;gap:14px}.trustitem{border:0;justify-content:flex-start}.section-top{align-items:start}.section-index{font-size:30px}.section-top h2{font-size:29px}section{padding:60px 0}.intro-points,.category-grid,.process-grid,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.category-visual{height:150px}.stock-callout,.global-banner{grid-template-columns:1fr;padding:25px}.global-banner h2{font-size:25px}.footer-grid{display:block}.footer-links{margin-top:20px}.form-card{padding:18px}.whatsapp-float{bottom:12px;left:12px}.hero-meta{gap:15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* SIFAD brand direction — aligned to the approved blue/gold identity */
+:root{--navy:#031a3b;--navy2:#07366e;--blue:#0876cf;--electric:#28a5f3;--gold:#e4ad35;--gold2:#ffd77a;--paper:#f2f6fb;--ink:#0b2445;--muted:#667b95}
+body{background:#f2f6fb}
+header{background:#061a3a;border-bottom:2px solid #dca72f}
+.nav{height:88px}
+.brand{font-size:29px;letter-spacing:1px;text-shadow:0 3px 12px #0008}
+.brand b{color:#e8b33e}
+.brand small{font-size:9px;letter-spacing:4px;color:#d4e7ff}
+.hero{min-height:670px;padding:56px 0 34px;background:radial-gradient(ellipse at 78% 38%,#1488df 0%,#0b4e91 23%,transparent 50%),linear-gradient(115deg,#03132d 0%,#062a5a 52%,#0a4d8d 100%)}
+.hero:before{background-size:38px 38px;opacity:.55}
+.hero-grid{grid-template-columns:.88fr 1.12fr;gap:20px}
+.hero h1{font-size:clamp(42px,5.1vw,68px);font-weight:1000;text-shadow:0 6px 25px #00132d}
+.hero h1 em{color:#f5bd48}
+.hero-copy{font-size:17px;color:#e0edfb}
+.eyebrow{color:#f1bd51}
+.hero-stage{min-height:425px}
+.stage-orbit{width:min(440px,90%);background:radial-gradient(circle,#2a9bea88,#0a2c5b55 60%,transparent 72%);border:1px solid #f3c45d;box-shadow:0 0 0 16px #ffffff0a,0 0 0 42px #ffffff07,0 28px 90px #00102a99}
+.stage-inner{width:78%;border-color:#c8e5ff99;background:linear-gradient(145deg,#d9efff33,#00132cbb)}
+.gear{font-size:clamp(120px,16vw,190px);color:#e7f5ff;text-shadow:0 12px 28px #00152f;filter:drop-shadow(0 0 16px #3bb0ff)}
+.stage-ribbon{background:linear-gradient(110deg,#fff,#e8edf4);border-right:5px solid #e4ad35;font-size:13px;box-shadow:0 12px 30px #00132b66}
+.stage-code{color:#d5eaff;letter-spacing:3px}
+.trustbar{background:#fff;border-bottom:2px solid #e6b84d}
+.trustgrid{padding:22px 0}
+.trustitem{font-size:13px;color:#0a2b56}
+.trusticon{color:#d49a21}
+section{padding:88px 0}
+.section-top h2{font-weight:1000}
+.intro{background:linear-gradient(180deg,#fff,#f5f8fc)}
+.intro-panel{background:linear-gradient(135deg,#031a3b,#0756a0);border:1px solid #e4ad35;box-shadow:0 25px 60px #092b5526}
+.categories{background:linear-gradient(180deg,#eaf2fb,#f8fbff)}
+.category{border:1px solid #cfdeee;box-shadow:0 12px 28px #06234a12}
+.category-visual{height:205px;background:radial-gradient(circle at 50% 38%,#178de4,#0b3970 65%,#041b3d)}
+.category-visual:before{width:205px;height:205px;border-color:#e8c46d88;box-shadow:0 0 0 17px #ffffff0a,0 0 0 42px #ffffff06}
+.category-visual span{font-size:72px;color:#eaf6ff;filter:drop-shadow(0 10px 15px #00142d)}
+.category-body h3{font-size:19px}
+.feature{background:linear-gradient(115deg,#03152f,#062d60 65%,#074a86)}
+.feature-main{background:linear-gradient(135deg,#0a62ae,#06244e);border:1px solid #e4ad35}
+.stock{background:#fff}
+.stock-callout{background:linear-gradient(110deg,#f7faff,#eaf2fb);border-right:5px solid #e4ad35}
+.process{background:#edf3fa}
+.step{border-top:3px solid #dca72f}
+.global-banner{background:linear-gradient(115deg,#031a3b,#07539b);border:1px solid #e3b64f}
+.request-aside{background:linear-gradient(145deg,#031a3b,#07539b);border-top:3px solid #e3b64f}
+footer{border-top:3px solid #e3b64f}
+.btn-gold{background:linear-gradient(135deg,#ffe08c,#d99c22);color:#061a3a;box-shadow:0 8px 22px #d8b45f3b}
+.btn-outline{border-color:#e7c36e;color:#fff}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-stage{min-height:320px}}
+@media(max-width:560px){.nav{height:72px}.brand{font-size:23px}.hero{padding:48px 0 32px}.hero h1{font-size:39px}.hero-stage{min-height:255px}.stage-orbit{width:245px}.category-visual{height:165px}}
+
+
+.top-strip{background:#03132c;color:#d9e8f8;font-size:11px;border-bottom:1px solid #d9aa42}
+.top-strip-inner{min-height:34px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top-strip a{color:#ffd77a;font-weight:900}
+.brand{position:relative;padding-left:42px}
+.brand-mark{position:absolute;left:0;top:-5px;font-size:34px;color:#e7b545;text-shadow:0 2px 12px #0008}
+.machine-composition{width:min(510px,100%);height:365px;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse,#1c9bea55,transparent 65%)}
+.machine-composition:before{content:"";position:absolute;width:310px;height:310px;border:1px solid #e9c66eaa;border-radius:50%;box-shadow:0 0 0 22px #ffffff09,0 0 0 48px #ffffff06}
+.machine-glow{position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#168de755,transparent 70%)}
+.machine-pump{position:absolute;z-index:2;right:8%;top:24%;width:185px;height:120px;border-radius:18px 32px 26px 14px;background:linear-gradient(145deg,#b9d7ee,#237fbd 30%,#064178 75%,#021a39);border:4px solid #9bbbd7;box-shadow:0 22px 30px #00132caa,inset 0 4px 10px #ffffff99;font-size:0;transform:rotate(-8deg)}
+.machine-pump:before,.machine-pump:after{content:"";position:absolute;background:linear-gradient(90deg,#d7e6f1,#3f6684,#e5eff7);border:2px solid #8fa8bb}
+.machine-pump:before{width:52px;height:52px;border-radius:50%;left:-30px;top:28px}
+.machine-pump:after{width:65px;height:22px;right:22px;bottom:-18px;border-radius:6px}
+.machine-cylinder{position:absolute;z-index:3;left:5%;bottom:26%;width:260px;height:44px;border-radius:8px;background:linear-gradient(180deg,#f3f8fc,#4f9bcf 35%,#07518b 70%,#d9e7f2);border:3px solid #bdd5e8;box-shadow:0 16px 28px #00132c99;transform:rotate(-13deg)}
+.machine-cylinder:before{content:"";position:absolute;left:-46px;top:8px;width:48px;height:22px;background:linear-gradient(180deg,#eaf2f8,#63849e);border-radius:5px}
+.machine-cylinder:after{content:"";position:absolute;right:-70px;top:8px;width:70px;height:22px;background:linear-gradient(180deg,#eaf2f8,#63849e);border-radius:5px}
+.machine-valve{position:absolute;z-index:4;left:32%;top:20%;width:88px;height:105px;background:linear-gradient(135deg,#f0f5f8,#657d91 30%,#152e46 65%,#a7bac8);border:3px solid #c3d4df;border-radius:8px;display:grid;place-items:center;color:#0a3158;font-size:50px;box-shadow:0 18px 25px #00132c99}
+.machine-hose{position:absolute;z-index:1;right:4%;bottom:14%;width:150px;height:82px;border:13px solid #101b27;border-left-color:#263d52;border-bottom-color:#080f18;border-radius:50%;transform:rotate(-22deg);filter:drop-shadow(0 8px 8px #00132c)}
+.machine-gear{position:absolute;z-index:5;left:12%;top:13%;font-size:65px;color:#e5edf4;text-shadow:0 6px 14px #00132c}
+.machine-label{position:absolute;bottom:1%;left:50%;transform:translateX(-50%);white-space:nowrap;color:#f7d17a;font-size:10px;letter-spacing:3px;font-weight:900}
+@media(max-width:560px){.top-strip-inner{font-size:9px;min-height:30px}.top-strip-inner span:nth-child(2){display:none}.brand{padding-left:30px}.brand-mark{font-size:27px}.machine-composition{height:255px}.machine-pump{transform:scale(.72) rotate(-8deg);right:0}.machine-cylinder{transform:scale(.72) rotate(-13deg);left:-10%}.machine-valve{transform:scale(.8)}.machine-hose{transform:scale(.75) rotate(-22deg)}.machine-gear{font-size:48px}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">SIFAD <b>HYDRAULIC</b><small>HYDRAULIC SOLUTIONS</small></a><nav class="navlinks" id="navlinks"><a href="#about">الشركة</a><a href="#categories">المنتجات</a><a href="#stock">المخزون</a><a href="#global">التوريد العالمي</a><a href="#request">طلب قطعة</a></nav><div class="nav-actions"><a class="btn btn-gold" href="https://wa.me/905550557481" target="_blank" rel="noopener">واتساب مباشر</a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button></div></div></header>
+<header><div class="top-strip"><div class="wrap top-strip-inner"><span>العربية　|　English　|　Türkçe</span><span>⌖　Altındağ, Ankara, Türkiye</span><a href="https://wa.me/905550557481" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a></div></div><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">⚙</span> SIFAD <b>HYDRAULIC</b><small>HYDRAULIC SOLUTIONS</small></a><nav class="navlinks" id="navlinks"><a href="#about">الشركة</a><a href="#categories">المنتجات</a><a href="#stock">المخزون</a><a href="#global">التوريد العالمي</a><a href="#request">طلب قطعة</a></nav><div class="nav-actions"><a class="btn btn-gold" href="https://wa.me/905550557481" target="_blank" rel="noopener">واتساب مباشر</a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button></div></div></header>
 <main id="home">
-<section class="hero"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">POWER • PERFORMANCE • RELIABILITY</div><h1>شريكك الموثوق في <em>الحلول الهيدروليكية</em></h1><p class="hero-copy">توريد قطع الهيدروليك ومكونات المعدات الثقيلة الجديدة والمستعملة من تركيا، مع متابعة مباشرة للطلبات ومساعدتك في تحديد القطعة المناسبة.</p><div class="hero-actions"><a class="btn btn-gold" href="#request">اطلب قطعة الآن <span>←</span></a><a class="btn btn-outline" href="#categories">اكتشف الأقسام</a></div><div class="hero-meta"><div><strong>01</strong> توريد من تركيا</div><div><strong>02</strong> قطع جديدة ومستعملة</div><div><strong>03</strong> أسواق إقليمية ودولية</div></div></div><div class="hero-stage reveal"><div class="stage-code">SIFAD / HYDRAULIC / SOLUTIONS</div><div class="stage-orbit"><div class="stage-inner"><div class="gear">⚙</div></div></div><div class="stage-ribbon">POWERING YOUR BUSINESS</div></div></div></section>
+<section class="hero"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">POWER • PERFORMANCE • RELIABILITY</div><h1>شريكك الموثوق في <em>الحلول الهيدروليكية</em></h1><p class="hero-copy">توريد قطع الهيدروليك ومكونات المعدات الثقيلة الجديدة والمستعملة من تركيا، مع متابعة مباشرة للطلبات ومساعدتك في تحديد القطعة المناسبة.</p><div class="hero-actions"><a class="btn btn-gold" href="#request">اطلب قطعة الآن <span>←</span></a><a class="btn btn-outline" href="#categories">اكتشف الأقسام</a></div><div class="hero-meta"><div><strong>01</strong> توريد من تركيا</div><div><strong>02</strong> قطع جديدة ومستعملة</div><div><strong>03</strong> أسواق إقليمية ودولية</div></div></div><div class="hero-stage reveal"><div class="stage-code">SIFAD / HYDRAULIC / SOLUTIONS</div><div class="machine-composition"><div class="machine-glow"></div><div class="machine-pump">▰</div><div class="machine-cylinder"></div><div class="machine-valve">▦</div><div class="machine-hose"></div><div class="machine-gear">⚙</div><div class="machine-label">HYDRAULIC POWER SYSTEMS</div></div><div class="stage-ribbon">POWERING YOUR BUSINESS</div></div></div></section>
 <div class="trustbar"><div class="wrap trustgrid"><div class="trustitem"><span class="trusticon">◆</span> توريد من تركيا</div><div class="trustitem"><span class="trusticon">◆</span> مكونات هيدروليكية</div><div class="trustitem"><span class="trusticon">◆</span> معدات ثقيلة</div><div class="trustitem"><span class="trusticon">◆</span> تواصل ومتابعة مباشرة</div></div></div>
 <section class="intro" id="about"><div class="wrap intro-grid"><div class="intro-copy reveal"><div class="eyebrow">ABOUT SIFAD</div><div class="goldline"></div><h2>حلول عملية، وتوريد يعتمد عليه</h2><p>SIFAD HYDRAULIC متخصصة في توريد وبيع قطع الهيدروليك وقطع المعدات الثقيلة. نعمل على فهم احتياج العميل ومراجعة بيانات المعدة والمواصفات قبل تأكيد التوفر والتفاصيل.</p><div class="intro-points"><div class="point">اختيارات جديدة ومستعملة</div><div class="point">تحديد القطعة بالمواصفات</div><div class="point">توريد حسب الطلب</div><div class="point">خدمة أسواق المنطقة</div></div></div><div class="intro-panel reveal"><div class="panel-stamp">SIFAD HYDRAULIC SOLUTIONS</div><div><h3>من القطعة المناسبة تبدأ كفاءة المعدة</h3><p>أرسل بيانات الآلية وصور القطعة، وسنتابع معك للوصول إلى الخيار المناسب والتحقق من تفاصيله.</p><a class="btn btn-gold" href="#request">ابدأ طلبك</a></div></div></div></section>
 <section class="categories" id="categories"><div class="wrap"><div class="section-top"><div><div class="eyebrow">PRODUCT PORTFOLIO</div><h2>استكشف فئات منتجاتنا</h2><p>أقسام واضحة تساعدك على الوصول إلى نوع القطعة المطلوبة بسرعة. صور ومحتوى الكتالوج التعريفي منفصلان عن بيانات المخزون الفعلي.</p></div><div class="section-index">01 / 06</div></div><div class="category-toolbar" role="group" aria-label="تصفية فئات المنتجات"><button class="filter active" data-filter="all">كل الأقسام</button><button class="filter" data-filter="hydraulic">الهيدروليك</button><button class="filter" data-filter="drive">أنظمة الحركة</button><button class="filter" data-filter="accessories">الملحقات</button></div><div class="category-grid">
